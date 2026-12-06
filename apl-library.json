@@ -1,0 +1,20 @@
+{
+  "name": "htmlcompare",
+  "package": "HTMLCompare",
+  "version": "1.0.0",
+  "title": "مكتبة htmlcompare — مكتبة htmlcompare للغة APL للغة APL",
+  "description": "مكتبة htmlcompare للغة APL. كلمات عربية للغة APL تلف حزمة htmlcompare.",
+  "entry": "htmlcompare_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "HTMLCompare"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "htmlcompare"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-htmlcompare"
+}
